@@ -1,0 +1,1 @@
+An outline of your custom multirotor build. A "Flamewheel" frame and a Pixhawk autopilot board are used as examples here, but other frames, setups and autopilots will have a similar process.
