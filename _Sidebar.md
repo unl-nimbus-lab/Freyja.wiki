@@ -1,8 +1,8 @@
 # Navigation
-- [Home][home]
-- [Basic Build][basicbuild]
-- [Setup motion capture][mocap]
-- [First flight (indoor)][firstflightindoor]
+- [**Home**][home]
+- [**Basic build**][basicbuild]
+- [**Setup motion capture**][mocap]
+- [**First flight (indoor)**][firstflightindoor]
 
 
 [home]: https://github.com/unl-nimbus-lab/Freyja/wiki
