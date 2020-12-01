@@ -1,8 +1,10 @@
 # Navigation
 - [**Home**][home]
 - [**Basic hardware build**][basicbuild]
+### Common
 - [**Software dependencies**][soft-depend]
 - [**Autopilot configuration**][ap-config]
+### Indoor
 - [**Setup motion capture**][mocap]
 - [**First flight (indoor)**][firstflightindoor]
 
