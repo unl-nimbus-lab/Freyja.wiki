@@ -2,6 +2,7 @@
 - [**Home**][home]
 - [**Basic hardware build**][basicbuild]
 - [**Software dependencies**][soft-depend]
+- [**Autopilot configuration**][ap-config]
 - [**Setup motion capture**][mocap]
 - [**First flight (indoor)**][firstflightindoor]
 
@@ -11,3 +12,4 @@
 [mocap]: https://github.com/unl-nimbus-lab/Freyja/wiki/Setup-motion-capture
 [firstflightindoor]: https://github.com/unl-nimbus-lab/Freyja/wiki/First-flight-(indoors)
 [soft-depend]: https://github.com/unl-nimbus-lab/Freyja/wiki/Software-dependencies
+[ap-config]: https://github.com/unl-nimbus-lab/Freyja/wiki/Autopilot-Tuning,-Firmware
