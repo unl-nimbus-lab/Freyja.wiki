@@ -4,6 +4,7 @@
 ### Common
 - [**Software dependencies**][soft-depend]
 - [**Autopilot configuration**][ap-config]
+- [**Thrust Calibration**][thrust-calib]
 ### Indoor
 - [**Setup motion capture**][mocap]
 - [**First flight (indoor)**][firstflightindoor]
@@ -15,3 +16,4 @@
 [firstflightindoor]: https://github.com/unl-nimbus-lab/Freyja/wiki/First-flight-(indoors)
 [soft-depend]: https://github.com/unl-nimbus-lab/Freyja/wiki/Software-dependencies
 [ap-config]: https://github.com/unl-nimbus-lab/Freyja/wiki/Autopilot-Tuning,-Firmware
+[thrust-calib]: https://github.com/unl-nimbus-lab/Freyja/wiki/Thrust-Calibration
