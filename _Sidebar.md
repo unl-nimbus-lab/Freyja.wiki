@@ -6,6 +6,7 @@
 - [**Autopilot configuration**][ap-config]
 - [**Thrust Calibration**][thrust-calib]
 - [**Writing Trajectories**][traj]
+- [**Writing Waypoints**][wph]
 ### Indoor
 - [**Setup motion capture**][mocap]
 - [**First flight (indoor)**][firstflightindoor]
@@ -19,3 +20,4 @@
 [ap-config]: https://github.com/unl-nimbus-lab/Freyja/wiki/Autopilot-Tuning,-Firmware
 [thrust-calib]: https://github.com/unl-nimbus-lab/Freyja/wiki/Thrust-Calibration
 [traj]: https://github.com/unl-nimbus-lab/Freyja/wiki/Writing-Trajectories
+[wph]: https://github.com/unl-nimbus-lab/Freyja/wiki/Writing-Waypoints
