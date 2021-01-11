@@ -12,3 +12,8 @@ vn = 0.5 * t;
 ```
 may _seem_ to be parabolic, but it still moves in the same straight-line northwards (but with an ever-increasing velocity).
 It also follows that if all the position references are constants (are not functions of time), then the corresponding velocity elements _must_ be zero.
+
+### Feed-forward
+Freyja also supports acceleration feed-forward: the full (actual) trajectory reference vector looks like so:   
+`[pn,  pe,  pd,  vn,  ve,  vd,  yaw, an, ae, ad]`   
+The last 3 elements are used internally as "feed-forward" components for the controller, and are not technically a "reference" that it chases. Note that if you only use the first form (7 elements), ROS automatically fills the acceleration terms with zeros (which is good). Enabling feed-forward is masked behind another launch argument, `enable_flatness_ff`, which must be set to `true` for these terms to take effect.
