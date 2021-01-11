@@ -1,0 +1,14 @@
+Freyja requires continuous trajectory references, **x<sub>r</sub>**, for the controller. This trajectory reference is, at minimum, a 7-vector of the form:
+`[pn,  pe,  pd,  vn,  ve,  vd,  yaw]`.
+This is a continuous "state" that the controller will attempt to maintain. Therefore, `vn` must be the first time-derivative of `pn`, and so on. For instance, to move in a straight line northwards at a velocity of 0.5 (m/s), it must be that:
+```
+pn = 0.5 * t + c;
+vn = 0.5;
+```
+with `c` as some constant offset, and `t` as the time. On a similar theme, note that:
+```
+pn = 0.5 * t * t + c;
+vn = 0.5 * t;
+```
+may _seem_ to be parabolic, but it still moves in the same straight-line northwards (but with an ever-increasing velocity).
+It also follows that if all the position references are constants (are not functions of time), then the corresponding velocity elements _must_ be zero.
