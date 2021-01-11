@@ -5,6 +5,7 @@
 - [**Software dependencies**][soft-depend]
 - [**Autopilot configuration**][ap-config]
 - [**Thrust Calibration**][thrust-calib]
+- [**Writing Trajectories**][traj]
 ### Indoor
 - [**Setup motion capture**][mocap]
 - [**First flight (indoor)**][firstflightindoor]
@@ -17,3 +18,4 @@
 [soft-depend]: https://github.com/unl-nimbus-lab/Freyja/wiki/Software-dependencies
 [ap-config]: https://github.com/unl-nimbus-lab/Freyja/wiki/Autopilot-Tuning,-Firmware
 [thrust-calib]: https://github.com/unl-nimbus-lab/Freyja/wiki/Thrust-Calibration
+[traj]: https://github.com/unl-nimbus-lab/Freyja/wiki/Writing-Trajectories
