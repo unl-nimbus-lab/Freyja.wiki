@@ -9,7 +9,7 @@
 - [**Writing Waypoints**][wph]
 ### Indoor
 - [**Setup motion capture**][mocap]
-- [**First flight (indoor)**][firstflightindoor]
+- [**First flight: Pixhawk (indoor)**][firstflightindoor]
 
 
 [home]: https://github.com/unl-nimbus-lab/Freyja/wiki
