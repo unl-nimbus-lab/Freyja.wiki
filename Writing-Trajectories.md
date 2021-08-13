@@ -1,3 +1,9 @@
+## Quick Reference
+**Topic Name (publish to):** `/reference_state`   
+**Message Type:** `freyja_msgs::ReferenceState`   
+**Consumer Nodes(s):** `lqg_controller`   
+**Recommended Rate:** 0Hz (last reference remains latched) -- `lc` Hz (`lc` is the controller rate, usually 40-50Hz).
+
 ## Basic structure
 Freyja requires continuous trajectory references, **x<sub>r</sub>**, for the controller. This trajectory reference is, at minimum, a 7-vector of the form:
 `[pn,  pe,  pd,  vn,  ve,  vd,  yaw]`.
