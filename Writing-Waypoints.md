@@ -1,3 +1,12 @@
+## Quick Reference
+**Topic Name (publish to):** `/discrete_waypoint_target`   
+**Message Type:** `freyja_msgs::WaypointTarget`   
+**Consumer Node(s):** `waypoint_handler` (must be launched by launch argument)   
+**Recommended Rate:** Whenever new waypoint required
+
+
+## Basic Structure
+
 If writing continuous trajectories is tiresome or complex for your application, Freyja also supports sending discrete waypoints that take the form:
 ```yaml
 terminal_pn, terminal_pe, terminal_pd
