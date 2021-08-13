@@ -7,6 +7,7 @@
 - [**Thrust Calibration**][thrust-calib]
 - [**Writing Trajectories**][traj]
 - [**Writing Waypoints**][wph]
+- [**Verification Checks**][verif]
 ### Indoor
 - [**Setup motion capture**][mocap]
 - [**First flight: Pixhawk (indoor)**][firstflightindoor]
@@ -21,3 +22,4 @@
 [thrust-calib]: https://github.com/unl-nimbus-lab/Freyja/wiki/Thrust-Calibration
 [traj]: https://github.com/unl-nimbus-lab/Freyja/wiki/Writing-Trajectories
 [wph]: https://github.com/unl-nimbus-lab/Freyja/wiki/Writing-Waypoints
+[verif]: https://github.com/unl-nimbus-lab/Freyja/wiki/Verification-Checks
