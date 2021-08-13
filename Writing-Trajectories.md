@@ -1,7 +1,7 @@
 ## Quick Reference
 **Topic Name (publish to):** `/reference_state`   
 **Message Type:** `freyja_msgs::ReferenceState`   
-**Consumer Nodes(s):** `lqg_controller`   
+**Consumer Node(s):** `lqg_controller`   
 **Recommended Rate:** 0Hz (last reference remains latched) -- `lc` Hz (`lc` is the controller rate, usually 40-50Hz).
 
 ## Basic structure
