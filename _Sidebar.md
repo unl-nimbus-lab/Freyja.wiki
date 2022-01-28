@@ -11,6 +11,9 @@
 ### Indoor
 - [**Setup motion capture**][mocap]
 - [**First flight: Pixhawk (indoor)**][firstflightindoor]
+### Advanced
+- [**Bias Compensation**][bias]
+- [**Acceleration FeedForward**][accel-ff]
 
 
 [home]: https://github.com/unl-nimbus-lab/Freyja/wiki
@@ -23,3 +26,6 @@
 [traj]: https://github.com/unl-nimbus-lab/Freyja/wiki/Writing-Trajectories
 [wph]: https://github.com/unl-nimbus-lab/Freyja/wiki/Writing-Waypoints
 [verif]: https://github.com/unl-nimbus-lab/Freyja/wiki/Verification-Checks
+
+[bias]: https://github.com/unl-nimbus-lab/Freyja/wiki/Bias-Compensation
+[accel-ff]: https://github.com/unl-nimbus-lab/Freyja/wiki/Acceleration-FeedForward
