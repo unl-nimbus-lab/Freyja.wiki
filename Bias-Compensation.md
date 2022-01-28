@@ -24,7 +24,8 @@ Freyja includes a bias compensation module that can determine external bias forc
 3. Estimator topics/debug:   
    - Topic `/controller_debug` : `freyja_msgs/ControllerDebug`   
    Contains a 4-vector that records the current biases (`bn, be, bd`) that are currently known to the controller. The fourth element is for `yaw` and is currently always zero. This topic is updated at the same rate as the controller is running.   
+   - Topic `/controller_debug` : `freyja_msgs/ControllerDebug`   
+   Also contains a `flags` variable which is a bit-field representation of the controller's internal state. See the [message structure](https://github.com/unl-nimbus-lab/Freyja/blob/master/freyja_msgs/msg/lqr_ctrl/ControllerDebug.msg) to find out which field corresponds to bias compensation.   
    - Topic `/bias_estimates` : `freyja_msgs/CurrentState`   
    Contains estimator's outputs. The format of the state vector is: `[pn, pe, pd, vn, ve, vd, bn, be, bd]`, where the `b*` elements are the estimated acceleration biases in north, east and down (world-frame) axes. The rest of the elements in the vector are additional debug data.   
-
    
