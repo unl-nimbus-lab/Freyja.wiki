@@ -3,9 +3,12 @@ Freyja can be used with several different autopilot boards, as long as the vehic
 The following instructions are written for ArduCopter; adapt these to your specific vehicle/autopilot. Ensure that the vehicle flies well following the next steps.
 
 # Necessary
-1. **Install correct firmware.**
-Freyja uses a customized ArduPilot firmware. The source files are maintained [here](https://github.com/ajshank/ArduPilot). See the `README-nimbus` file to get the pre-built binaries for common boards. Install this custom firmware. It removes _no_ features from the official firmware, but adds a custom flight mode: "Computer" `COMP_CTRL`. Configure your RC to switch in and out of this mode. If MP/QGC doesn't show this as a drop-down option, search for the corresponding `FLT_MODE_N` parameter, and set it to the number 25. This is the enumeration for this custom mode.   
-   > When updating the firmware, the parameters are retained as such - so if the vehicle flew well before, it should fly well after.
+1. **Install correct firmware.**   
+   * Freyja typically works with a customized ArduPilot firmware. The source files are maintained [here](https://github.com/ajshank/ArduPilot). See the `README-nimbus` file to get the pre-built binaries for common boards. Install this custom firmware. It removes _no_ features from the official firmware, but adds a custom flight mode: "Computer" `COMP_CTRL`. Configure your RC to switch in and out of this mode. If MP/QGC doesn't show this as a drop-down option, search for the corresponding `FLT_MODE_N` parameter, and set it to the number 25. This is the enumeration for this custom mode.   
+      > When updating the firmware, the parameters are retained as such - so if the vehicle flew well before, it should fly well after.   
+
+   * New versions of ArduPilot (4.1+) now be directly used without customisation. The suitable mode now is `Guided_NoGPS`. For this to work, you must also set `ThrustAsThrust` field within the parameter `G2_OPTIONS`.   
+   * Other autopilot stacks can also work if they provide an interface for Freyja's output. For example, PX4's `OFFBOARD` mode should work almost similar (although untested), especially if using `mavros`.
 2. **Change flight response (careful!).**   
 Freyja requires the vehicle response to commands to be very "crisp". If the vehicle response to pilot roll/pitch commands is too soft (or damped), the implicit "no-lag" assumption made by classical formulations is violated. Tune the vehicle to be very responsive to user stick commands. Then, in MP/QGC, search for a parameter called `atc_input_tc` and set it to between [0.06 .. 0.1] (0.1 is the safer end). Note that some input filtering is desirable to attenuate high-frequency command responses. Changing this to less than 0.05 can make the vehicle very difficult to fly.
 3. **Adjust communication rates.**  
