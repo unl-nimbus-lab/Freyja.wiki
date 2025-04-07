@@ -1,6 +1,7 @@
 # Navigation
 - [**Home**][home]
 - [**Basic hardware build**][basicbuild]
+- [**Debugging and Reporting**][debugging]
 ### Common
 - [**Software dependencies**][soft-depend]
 - [**Autopilot configuration**][ap-config]
@@ -18,6 +19,7 @@
 
 [home]: https://github.com/unl-nimbus-lab/Freyja/wiki
 [basicbuild]: https://github.com/unl-nimbus-lab/Freyja/wiki/Basic-vehicle-build
+[debugging]: https://github.com/unl-nimbus-lab/Freyja/wiki/Debugging-and-Reporting
 [mocap]: https://github.com/unl-nimbus-lab/Freyja/wiki/Setup-motion-capture
 [firstflightindoor]: https://github.com/unl-nimbus-lab/Freyja/wiki/First-flight:-Pixhawk-(indoors)
 [soft-depend]: https://github.com/unl-nimbus-lab/Freyja/wiki/Software-dependencies
